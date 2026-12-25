@@ -1,0 +1,6 @@
+{
+  "name": "Cute Race",
+  "description": "เกมแข่งรถสุดน่ารักสไตล์การ์ตูนพาสเทล หลบสิ่งกีดขวาง เก็บเหรียญและดาว พร้อมบันทึกคะแนนสูงสุด",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
